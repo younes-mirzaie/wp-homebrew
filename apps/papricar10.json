@@ -1,0 +1,27 @@
+{
+    "id":  "papricar10",
+    "name":  "Papricar",
+    "author":  "",
+    "description":  "Travel journal and maps",
+    "license":  "",
+    "source":  "",
+    "icon":  "https://younes-mirzaie.github.io/wp-homebrew/icons/papricar.png",
+    "releases":  [
+                     {
+                         "version":  "0.1.0.0",
+                         "kind":  "appx",
+                         "arch":  "arm",
+                         "package_name":  "Papricar.Universal",
+                         "product_id":  "6F2D8C41-3B7E-4A95-9D10-C4E85A2B7F63",
+                         "publisher":  "CN=Papricar",
+                         "url":  "https://younes-mirzaie.github.io/wp-homebrew/packages/Papricar_0.1.0.0_ARM.appx",
+                         "sha256":  "7de1cc58b710b6deca4f57ce0bc51547c862937f6f0c4bf88ec699671773c442",
+                         "size":  774642,
+                         "min_os":  "10.0.15063.0",
+                         "notes":  "First Windows 10 Mobile version of Papricar, the travel journal with its own maps.",
+                         "added":  "2026-12-06"
+                     }
+                 ],
+    "icon_sha256":  "75671cf956cc3783724e61d2930f78947b286347028790ec83f0f6225c59c4ae",
+    "icon_size":  5869
+}

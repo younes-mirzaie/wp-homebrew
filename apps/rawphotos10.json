@@ -1,0 +1,27 @@
+{
+  "id": "rawphotos10",
+  "name": "Raw Photos",
+  "author": "",
+  "description": "Shows the raw photos on your phone and copies them to Windows and Mac over Wi-Fi.",
+  "license": "MPL-2.0",
+  "source": "https://github.com/younes-mirzaie/homebrews-windows",
+  "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
+  "releases": [
+    {
+      "version": "0.2.0.0",
+      "kind": "appx",
+      "arch": "arm",
+      "package_name": "RawPhotos",
+      "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
+      "publisher": "CN=RawPhotos",
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.2.0.0_ARM.appx",
+      "sha256": "2ef30d350efbb8b49618ea808223b7c749e1f2bdccaabb29ba78d63004d0ebfb",
+      "size": 755709,
+      "min_os": "10.0.15063.0",
+      "notes": "First version: grid and viewer for raw photos, delete, and Wi-Fi access from a browser or the Raw Photos Sync app.",
+      "added": "2026-12-24"
+    }
+  ],
+  "icon_sha256": "f78d441f78382b5886914e20c3165024a67aaf94e26ef0b548699262276b00cb",
+  "icon_size": 8894
+}

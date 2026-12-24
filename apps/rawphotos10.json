@@ -8,20 +8,20 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
   "releases": [
     {
-      "version": "0.5.0.0",
+      "version": "0.5.1.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "RawPhotos",
       "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
       "publisher": "CN=RawPhotos",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.5.0.0_ARM.appx",
-      "sha256": "d05d81f4d8e54a92407cd2ac6933d9b17cc4ca7ad05c1be289e75105896334f3",
-      "size": 1462830,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.5.1.0_ARM.appx",
+      "sha256": "0333597ead46d42ef3db509825d164f430903a910c9eb119306e2ed5df88d50f",
+      "size": 1424527,
       "min_os": "10.0.15063.0",
-      "notes": "Raw Photos is now called Rawzy. Turn on Sync in the background to let linked computers copy photos while the app is closed.",
+      "notes": "New icon.",
       "added": "2026-12-24"
     }
   ],
-  "icon_sha256": "f78d441f78382b5886914e20c3165024a67aaf94e26ef0b548699262276b00cb",
-  "icon_size": 8894
+  "icon_sha256": "2739591397190357696557100bf0b4e12bf12a47bb65d361bf1099f935195d90",
+  "icon_size": 6144
 }

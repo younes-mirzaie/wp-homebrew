@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.8.1.0",
+                         "version": "0.8.2.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.1.0_ARM.appx",
-                         "sha256": "8797602a2a15f86a10e09dd4ed027f1d34eb8b2d8086cdbd8929d9273cdf192b",
-                         "size": 9365791,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.2.0_ARM.appx",
+                         "sha256": "c249d83e484a8e054276e8492eeb445b1bbfba8638fc3608c78760762d912341",
+                         "size": 9414576,
                          "min_os": "10.0.15063.0",
-                         "notes": "Inline bots: type @bot and a search to pick its answers.",
+                         "notes": "Mini Apps open inside RetroTel (best effort, some won\u0027t work).",
                          "added": "2026-12-24"
                      }
                  ],

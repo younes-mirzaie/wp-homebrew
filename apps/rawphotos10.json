@@ -8,17 +8,17 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
   "releases": [
     {
-      "version": "0.3.0.0",
+      "version": "0.4.0.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "RawPhotos",
       "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
       "publisher": "CN=RawPhotos",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.3.0.0_ARM.appx",
-      "sha256": "bb0f833e4db4958e6f0628fbd7c0f228ae5b70da3cc309815ee4ec7d2c6dcdbf",
-      "size": 757572,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.4.0.0_ARM.appx",
+      "sha256": "d699b249c9dcbd93fc0a5b8a3df749094e62c11bd7027dbe99a975e1f888efb2",
+      "size": 1433358,
       "min_os": "10.0.15063.0",
-      "notes": "Computers paired once can find the phone on any Wi-Fi they share.",
+      "notes": "Link a computer by scanning the QR code in Raw Photos Sync, and unlink devices one by one.",
       "added": "2026-12-24"
     }
   ],

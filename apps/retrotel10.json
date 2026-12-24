@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.8.2.0",
+                         "version": "0.8.3.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.2.0_ARM.appx",
-                         "sha256": "c249d83e484a8e054276e8492eeb445b1bbfba8638fc3608c78760762d912341",
-                         "size": 9414576,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.3.0_ARM.appx",
+                         "sha256": "83d7b62f913b21edcd7bdbfc4b2fe771f4a874da6b789ba6f9f5da47bd2b6282",
+                         "size": 9449082,
                          "min_os": "10.0.15063.0",
-                         "notes": "Mini Apps open inside RetroTel (best effort, some won\u0027t work).",
+                         "notes": "Telegram Stars: balance, history, gifts, paid posts and Star reactions.",
                          "added": "2026-12-24"
                      }
                  ],

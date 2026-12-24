@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.1.0",
+                         "version": "0.7.3.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.1.0_ARM.appx",
-                         "sha256": "815f3cefebbf1dc36bd782fa888a2601efb410ecc8c25662c43193f12f2afdab",
-                         "size": 8024967,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.3.0_ARM.appx",
+                         "sha256": "9198ad7ee55b853f43114fb9e9218106c05675d838f55f126c40e269ee523d4d",
+                         "size": 8038511,
                          "min_os": "10.0.15063.0",
-                         "notes": "Forum groups show their topics.",
+                         "notes": "Light or dark theme in Settings. Stories: watch them from More, Stories.",
                          "added": "2026-12-24"
                      }
                  ],

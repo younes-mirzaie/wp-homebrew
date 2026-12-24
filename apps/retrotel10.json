@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.5.0",
+                         "version": "0.7.6.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.5.0_ARM.appx",
-                         "sha256": "91f55f85e69629d2e6757b2db47967029ea3f7d1916007994395dec2c0d2ca6d",
-                         "size": 8056688,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.6.0_ARM.appx",
+                         "sha256": "b543ec172d31db6e3df65d6e6fbd521b1bd8630e7e10e8cfa819101c5595b3da",
+                         "size": 9040369,
                          "min_os": "10.0.15063.0",
-                         "notes": "Add a second Telegram account in Settings and switch in one tap.",
+                         "notes": "Disappearing photos and videos. New emoji show on every phone.",
                          "added": "2026-12-24"
                      }
                  ],

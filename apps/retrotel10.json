@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.8.4.0",
+                         "version": "0.8.5.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.4.0_ARM.appx",
-                         "sha256": "039065df98fc0c1e520d9fc9516ee2be75b0fe7067e1b382814b4cc73adae9f1",
-                         "size": 9459735,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.5.0_ARM.appx",
+                         "sha256": "2e2fbe95bed8b802a7dda8d11271f3714d0d64c545be7f22c3220e02e84d0796",
+                         "size": 9484349,
                          "min_os": "10.0.15063.0",
-                         "notes": "Translate messages, summaries, voice to text, and AI spelling fixes.",
+                         "notes": "Telegram Business settings and quick replies (needs Premium).",
                          "added": "2026-12-24"
                      }
                  ],

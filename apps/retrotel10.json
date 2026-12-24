@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.9.0",
+                         "version": "0.8.0.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.9.0_ARM.appx",
-                         "sha256": "85570afa091e1511511d675209d5b99f9d02ada43fd93d6d057ffec0c5c22f62",
-                         "size": 9308088,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.0.0_ARM.appx",
+                         "sha256": "a0709ede03a56b01b6eb29dce3f5f29403b0703915035c8372145105b7178395",
+                         "size": 9347344,
                          "min_os": "10.0.15063.0",
-                         "notes": "Video stickers play in chats.",
+                         "notes": "Bots: buttons, reply keyboards and commands. t.me links open in RetroTel.",
                          "added": "2026-12-24"
                      }
                  ],

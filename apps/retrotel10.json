@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.4.0.0",
+                         "version": "0.5.0.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.4.0.0_ARM.appx",
-                         "sha256": "04acc7032882787a43b3acfe1a09dcb24d0bfdfdbda6ced148c563c4fa68c7f8",
-                         "size": 3821914,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.5.0.0_ARM.appx",
+                         "sha256": "72e8f514f205d482bd6c89f493f7d2c974abaef56f00f071a321376de6b4e79e",
+                         "size": 3866834,
                          "min_os": "10.0.15063.0",
-                         "notes": "Edit, forward and pin messages, send and open files, formatted text and link previews, search across chats and messages, Saved Messages, archived chats, and press and hold a chat to pin, mute or archive it.",
+                         "notes": "Chat folders as pivot pages, search inside a chat, group member list and admin basics (add or remove members, rename, description, invite link), and leave a group or channel.",
                          "added": "2026-12-24"
                      }
                  ],

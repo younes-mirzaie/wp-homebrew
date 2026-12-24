@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.7.0",
+                         "version": "0.7.8.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.7.0_ARM.appx",
-                         "sha256": "9c8c5702459b5c4e9159a6d8e7067c5089216e07006a55cbc7dfaacb7ef837d1",
-                         "size": 9119119,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.8.0_ARM.appx",
+                         "sha256": "44172fb4a7f89b75550d77e7403aac5db2b79e6c356c5776b11e9c5614316657",
+                         "size": 9175494,
                          "min_os": "10.0.15063.0",
-                         "notes": "Animated stickers play in chats. Tap one to play it again.",
+                         "notes": "Secret chats. Archived chats in one row. Last seen in chats.",
                          "added": "2026-12-24"
                      }
                  ],

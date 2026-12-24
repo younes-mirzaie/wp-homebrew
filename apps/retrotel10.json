@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.6.0",
+                         "version": "0.7.7.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.6.0_ARM.appx",
-                         "sha256": "b543ec172d31db6e3df65d6e6fbd521b1bd8630e7e10e8cfa819101c5595b3da",
-                         "size": 9040369,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.7.0_ARM.appx",
+                         "sha256": "9c8c5702459b5c4e9159a6d8e7067c5089216e07006a55cbc7dfaacb7ef837d1",
+                         "size": 9119119,
                          "min_os": "10.0.15063.0",
-                         "notes": "Disappearing photos and videos. New emoji show on every phone.",
+                         "notes": "Animated stickers play in chats. Tap one to play it again.",
                          "added": "2026-12-24"
                      }
                  ],

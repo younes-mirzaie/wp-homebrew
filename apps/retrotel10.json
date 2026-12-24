@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.3.0.0",
+                         "version": "0.4.0.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.3.0.0_ARM.appx",
-                         "sha256": "fe9959b40a82628049370423087b52c25c685c8b82a8fdc065c88ab39280eaa6",
-                         "size": 3736042,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.4.0.0_ARM.appx",
+                         "sha256": "04acc7032882787a43b3acfe1a09dcb24d0bfdfdbda6ced148c563c4fa68c7f8",
+                         "size": 3821914,
                          "min_os": "10.0.15063.0",
-                         "notes": "Moves to Telegram\u0027s current protocol (layer 237). Sign in with a QR code from another device, sponsored messages in channels, and a check for new messages every 15 minutes while the app is closed.",
+                         "notes": "Edit, forward and pin messages, send and open files, formatted text and link previews, search across chats and messages, Saved Messages, archived chats, and press and hold a chat to pin, mute or archive it.",
                          "added": "2026-12-24"
                      }
                  ],

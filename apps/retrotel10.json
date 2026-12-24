@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.6.1.0",
+                         "version": "0.6.2.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.1.0_ARM.appx",
-                         "sha256": "3b61107c0e0c560c64c3098222bd94750617908f9cd967ba4fbd4c45c8ec188d",
-                         "size": 4346460,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.2.0_ARM.appx",
+                         "sha256": "30267be333592efdf1241c1e001df4f24bb3bced5b0b3915fbf38c88422cea93",
+                         "size": 4356014,
                          "min_os": "10.0.15063.0",
-                         "notes": "Voice messages: play them, and record new ones from the attach menu.",
+                         "notes": "Videos and GIFs: previews in the chat, tap to play.",
                          "added": "2026-12-24"
                      }
                  ],

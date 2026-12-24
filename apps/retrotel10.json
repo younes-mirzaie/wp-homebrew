@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.5.0",
+                         "version": "0.9.6.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.5.0_ARM.appx",
-                         "sha256": "d89eefa62d280660b06920de2498f5f55c92445e5114da4681ec02bb36ddb5f1",
-                         "size": 9629458,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.6.0_ARM.appx",
+                         "sha256": "f7e7e363d278c62c3043309872f791695f032d8e8959d944ea778909ca08ef21",
+                         "size": 9636655,
                          "min_os": "10.0.15063.0",
-                         "notes": "Four tabs: Chats, Calls, Contacts, Settings. Pinned message bar. Channel bar with mute, gift and search. Spoilers glitter. Photos fill captioned bubbles. Clearer sponsored messages.",
+                         "notes": "Add a caption before sending photos, videos and files.",
                          "added": "2026-12-24"
                      }
                  ],

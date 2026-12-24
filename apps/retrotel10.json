@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.3.0",
+                         "version": "0.7.4.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.3.0_ARM.appx",
-                         "sha256": "9198ad7ee55b853f43114fb9e9218106c05675d838f55f126c40e269ee523d4d",
-                         "size": 8038511,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.4.0_ARM.appx",
+                         "sha256": "734799365582809149de20a6e0fbdbdd9fbfc823d10bb56bdf3733bdf1b5bafe",
+                         "size": 8052140,
                          "min_os": "10.0.15063.0",
-                         "notes": "Light or dark theme in Settings. Stories: watch them from More, Stories.",
+                         "notes": "GIFs play in the chat. Double tap a message to react.",
                          "added": "2026-12-24"
                      }
                  ],

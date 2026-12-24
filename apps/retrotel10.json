@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.4.0",
+                         "version": "0.7.5.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.4.0_ARM.appx",
-                         "sha256": "734799365582809149de20a6e0fbdbdd9fbfc823d10bb56bdf3733bdf1b5bafe",
-                         "size": 8052140,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.5.0_ARM.appx",
+                         "sha256": "91f55f85e69629d2e6757b2db47967029ea3f7d1916007994395dec2c0d2ca6d",
+                         "size": 8056688,
                          "min_os": "10.0.15063.0",
-                         "notes": "GIFs play in the chat. Double tap a message to react.",
+                         "notes": "Add a second Telegram account in Settings and switch in one tap.",
                          "added": "2026-12-24"
                      }
                  ],

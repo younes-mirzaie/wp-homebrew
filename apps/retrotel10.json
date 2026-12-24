@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.6.2.0",
+                         "version": "0.6.4.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.2.0_ARM.appx",
-                         "sha256": "30267be333592efdf1241c1e001df4f24bb3bced5b0b3915fbf38c88422cea93",
-                         "size": 4356014,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.4.0_ARM.appx",
+                         "sha256": "0e72bcdfee8a133daf656585de305b1e5e5be2efe57d62bbf235a74ddbe388a7",
+                         "size": 4405076,
                          "min_os": "10.0.15063.0",
-                         "notes": "Videos and GIFs: previews in the chat, tap to play.",
+                         "notes": "Polls: vote and see results. Locations: open in Maps, send your own. Photo albums: pick several photos to send them together.",
                          "added": "2026-12-24"
                      }
                  ],

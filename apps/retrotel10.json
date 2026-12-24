@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.7.0.0",
+                         "version": "0.7.1.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.0.0_ARM.appx",
-                         "sha256": "31ede8fad32e145ec991ee74909e6ee43ff1a6088ef6a1c7c3e57fda618b565e",
-                         "size": 8023574,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.7.1.0_ARM.appx",
+                         "sha256": "815f3cefebbf1dc36bd782fa888a2601efb410ecc8c25662c43193f12f2afdab",
+                         "size": 8024967,
                          "min_os": "10.0.15063.0",
-                         "notes": "Press and hold Send to schedule a message or send without sound.",
+                         "notes": "Forum groups show their topics.",
                          "added": "2026-12-24"
                      }
                  ],

@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.0.0",
+                         "version": "0.9.1.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.0.0_ARM.appx",
-                         "sha256": "3c55875617ccad87064d6805d99d50b4166bb533b7e7daf7c11d43ac96f751c0",
-                         "size": 9511307,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.1.0_ARM.appx",
+                         "sha256": "1c2cba3fbb309d45f32fac240de57de0dc78cb1acdebbee63df45656b509a5e8",
+                         "size": 9531025,
                          "min_os": "10.0.15063.0",
-                         "notes": "GIFs loop on their own. New sticker and GIF picker.",
+                         "notes": "Make polls, quizzes and checklists. Share contacts.",
                          "added": "2026-12-24"
                      }
                  ],

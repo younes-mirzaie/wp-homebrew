@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.3.0",
+                         "version": "0.9.4.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.3.0_ARM.appx",
-                         "sha256": "d0891989ca81101feb4c1ff6c1da59b4843f348b3b98aa43722fef34b407a89d",
-                         "size": 9576840,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.4.0_ARM.appx",
+                         "sha256": "6d0903b20c062c6edcd0cdb314fc7dc1cdcecfae5bb1b1f0a9266064ad6e2d8e",
+                         "size": 9592752,
                          "min_os": "10.0.15063.0",
-                         "notes": "Record and send videos and round video messages. Add contacts, notes and birthdays.",
+                         "notes": "One check when sent, two when read. Photos and videos without a caption show without a bubble. Reactions show who reacted.",
                          "added": "2026-12-24"
                      }
                  ],

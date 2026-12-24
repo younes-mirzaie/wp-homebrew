@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.8.3.0",
+                         "version": "0.8.4.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.3.0_ARM.appx",
-                         "sha256": "83d7b62f913b21edcd7bdbfc4b2fe771f4a874da6b789ba6f9f5da47bd2b6282",
-                         "size": 9449082,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.8.4.0_ARM.appx",
+                         "sha256": "039065df98fc0c1e520d9fc9516ee2be75b0fe7067e1b382814b4cc73adae9f1",
+                         "size": 9459735,
                          "min_os": "10.0.15063.0",
-                         "notes": "Telegram Stars: balance, history, gifts, paid posts and Star reactions.",
+                         "notes": "Translate messages, summaries, voice to text, and AI spelling fixes.",
                          "added": "2026-12-24"
                      }
                  ],

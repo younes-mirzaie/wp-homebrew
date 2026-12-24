@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.5.1.0",
+                         "version": "0.6.0.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.5.1.0_ARM.appx",
-                         "sha256": "82d53cf8ab3287e4a1dfdd8889482314959cecf97de442e2b22b4f1a0f813cfb",
-                         "size": 3849767,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.0.0_ARM.appx",
+                         "sha256": "fc4c4ea0939ee25225cd4d8551e8fe079c0a000c2a9e93ba0f8bece7c9f0d7d1",
+                         "size": 3859017,
                          "min_os": "10.0.15063.0",
-                         "notes": "New icon.",
+                         "notes": "Reactions: see them under messages, add your own from the message menu.",
                          "added": "2026-12-24"
                      }
                  ],

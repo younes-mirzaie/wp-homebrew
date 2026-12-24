@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.4.0",
+                         "version": "0.9.5.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.4.0_ARM.appx",
-                         "sha256": "6d0903b20c062c6edcd0cdb314fc7dc1cdcecfae5bb1b1f0a9266064ad6e2d8e",
-                         "size": 9592752,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.5.0_ARM.appx",
+                         "sha256": "d89eefa62d280660b06920de2498f5f55c92445e5114da4681ec02bb36ddb5f1",
+                         "size": 9629458,
                          "min_os": "10.0.15063.0",
-                         "notes": "One check when sent, two when read. Photos and videos without a caption show without a bubble. Reactions show who reacted.",
+                         "notes": "Four tabs: Chats, Calls, Contacts, Settings. Pinned message bar. Channel bar with mute, gift and search. Spoilers glitter. Photos fill captioned bubbles. Clearer sponsored messages.",
                          "added": "2026-12-24"
                      }
                  ],

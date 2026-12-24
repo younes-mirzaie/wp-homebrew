@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.6.5.0",
+                         "version": "0.6.6.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.5.0_ARM.appx",
-                         "sha256": "eda23fb428c17f9edf86aa3f44995814f1ee18782801722ca4cc9ded7a4571fa",
-                         "size": 7971626,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.6.6.0_ARM.appx",
+                         "sha256": "2b53c8ed6a88adb88bf9314e43049a2ed4a00087848cdfff8294e5dba467414e",
+                         "size": 7999014,
                          "min_os": "10.0.15063.0",
-                         "notes": "Stickers now show as pictures.",
+                         "notes": "Reactions update live. Tap a chat\u0027s title or a sender\u0027s picture for their profile. Profile pictures in chats.",
                          "added": "2026-12-24"
                      }
                  ],

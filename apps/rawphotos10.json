@@ -8,18 +8,18 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
   "releases": [
     {
-      "version": "0.5.2.0",
+      "version": "0.6.0.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "RawPhotos",
       "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
       "publisher": "CN=RawPhotos",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.5.2.0_ARM.appx",
-      "sha256": "8f6c7c8ff3306072fb7fba2e3697a4d2a0b81eda4f75a1a9cca14ffac540f8e9",
-      "size": 1427480,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.6.0.0_ARM.appx",
+      "sha256": "edbf192894cdb42f14bc7f73881fd9a7618f376e8d57ff48ffe161932835b7b4",
+      "size": 1468143,
       "min_os": "10.0.15063.0",
-      "notes": "The camera picture is upright when you scan a code.",
-      "added": "2026-12-24"
+      "notes": "Clear copied photos after a while (off by default), and a guide for the first start.",
+      "added": "2026-12-25"
     }
   ],
   "icon_sha256": "2739591397190357696557100bf0b4e12bf12a47bb65d361bf1099f935195d90",

@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.7.1",
+                         "version": "0.9.8.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.7.1_ARM.appx",
-                         "sha256": "fbf2547a5d74070d13d7224640354850a9aef2d0295e6a733f67a86b8a6bd963",
-                         "size": 9669446,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.8.0_ARM.appx",
+                         "sha256": "3dbf00b6bf0d22f9eb75bf3a7f1ad7a6d40be0fc9957579039fa6313b55b060b",
+                         "size": 9711750,
                          "min_os": "10.0.15063.0",
-                         "notes": "Built-in emoji picker. Shared media on profiles. Flat message box. Refreshes on open.",
+                         "notes": "Keeps loaded chats, messages and pictures on the phone so they show at once.",
                          "added": "2026-12-25"
                      }
                  ],

@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.11.0",
+                         "version": "0.9.12.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.11.0_ARM.appx",
-                         "sha256": "397053a64d5c4e87aaaa4224749cdfb596ae1fae1a2d03bfd7d4d84918392594",
-                         "size": 9724352,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.12.0_ARM.appx",
+                         "sha256": "ffe80facf6c0fe7cd92f9d0dbc388886ee16cf07bf3f601838c7fbe6aa9b031c",
+                         "size": 9727571,
                          "min_os": "10.0.15063.0",
-                         "notes": "Iran flag with the lion and sun. A bookmark icon for Saved Messages. More room on the main screen without the title. Press and hold your picture in the bar to switch accounts or add one.",
+                         "notes": "Settings redone in the Windows 10 Mobile style: your picture and name on top, then rows with icons. Licenses open on their own.",
                          "added": "2026-12-25"
                      }
                  ],

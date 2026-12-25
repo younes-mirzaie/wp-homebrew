@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.10.0",
+                         "version": "0.9.11.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.10.0_ARM.appx",
-                         "sha256": "e2f617a4f6df1759bd9c3193e842df0aec9d89b73c227cc01cb14ecf56e4e28d",
-                         "size": 9719837,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.11.0_ARM.appx",
+                         "sha256": "397053a64d5c4e87aaaa4224749cdfb596ae1fae1a2d03bfd7d4d84918392594",
+                         "size": 9724352,
                          "min_os": "10.0.15063.0",
-                         "notes": "Every flag now comes from Twemoji\u0027s latest release. England, Scotland, Wales, pirate, rainbow and transgender flags show properly instead of as black flags, and England, Scotland and Wales are back in the emoji picker.",
+                         "notes": "Iran flag with the lion and sun. A bookmark icon for Saved Messages. More room on the main screen without the title. Press and hold your picture in the bar to switch accounts or add one.",
                          "added": "2026-12-25"
                      }
                  ],

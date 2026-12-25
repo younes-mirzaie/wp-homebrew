@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.9.0",
+                         "version": "0.9.10.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.9.0_ARM.appx",
-                         "sha256": "cf5eee76f5c1935320802639cf1b03b4d282285746f057861328e5b7599c682d",
-                         "size": 9721052,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.10.0_ARM.appx",
+                         "sha256": "e2f617a4f6df1759bd9c3193e842df0aec9d89b73c227cc01cb14ecf56e4e28d",
+                         "size": 9719837,
                          "min_os": "10.0.15063.0",
-                         "notes": "Simpler main screen: your picture in the bottom bar opens Settings, Search and Saved Messages sit beside it, and the More menu is gone. Add contact is on the Contacts tab. Archived chats and Saved Messages have icons. Stories and today\u0027s birthdays show on top of the chat list when there are any. Fixed flags that showed as black flags in the emoji picker.",
+                         "notes": "Every flag now comes from Twemoji\u0027s latest release. England, Scotland, Wales, pirate, rainbow and transgender flags show properly instead of as black flags, and England, Scotland and Wales are back in the emoji picker.",
                          "added": "2026-12-25"
                      }
                  ],

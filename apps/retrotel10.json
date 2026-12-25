@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.12.0",
+                         "version": "0.9.14.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.12.0_ARM.appx",
-                         "sha256": "ffe80facf6c0fe7cd92f9d0dbc388886ee16cf07bf3f601838c7fbe6aa9b031c",
-                         "size": 9727571,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.14.0_ARM.appx",
+                         "sha256": "290b6a13d15b3ddc0e4fc222ade12c48910aa1a2fb950d32162beb71f2fc6b85",
+                         "size": 9731049,
                          "min_os": "10.0.15063.0",
-                         "notes": "Settings redone in the Windows 10 Mobile style: your picture and name on top, then rows with icons. Licenses open on their own.",
+                         "notes": "On wide windows (PC, tablet, Continuum) chats now sit on the left and the open chat on the right; photos, videos and Mini Apps still open full screen, and Back closes the open chat. The bottom bar now sits under the chat list only, and your picture lines up with Search and Saved.",
                          "added": "2026-12-25"
                      }
                  ],

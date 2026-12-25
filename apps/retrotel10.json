@@ -8,18 +8,18 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.6.0",
+                         "version": "0.9.7.1",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.6.0_ARM.appx",
-                         "sha256": "f7e7e363d278c62c3043309872f791695f032d8e8959d944ea778909ca08ef21",
-                         "size": 9636655,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.7.1_ARM.appx",
+                         "sha256": "fbf2547a5d74070d13d7224640354850a9aef2d0295e6a733f67a86b8a6bd963",
+                         "size": 9669446,
                          "min_os": "10.0.15063.0",
-                         "notes": "Add a caption before sending photos, videos and files.",
-                         "added": "2026-12-24"
+                         "notes": "Built-in emoji picker. Shared media on profiles. Flat message box. Refreshes on open.",
+                         "added": "2026-12-25"
                      }
                  ],
     "icon_sha256": "89509c98e04debf4df23aa7965c051dce2c5f4431e5fd2a49dd54b0ddbea3638",

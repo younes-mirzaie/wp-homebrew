@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.8.0",
+                         "version": "0.9.9.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.8.0_ARM.appx",
-                         "sha256": "3dbf00b6bf0d22f9eb75bf3a7f1ad7a6d40be0fc9957579039fa6313b55b060b",
-                         "size": 9711750,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.9.0_ARM.appx",
+                         "sha256": "cf5eee76f5c1935320802639cf1b03b4d282285746f057861328e5b7599c682d",
+                         "size": 9721052,
                          "min_os": "10.0.15063.0",
-                         "notes": "Keeps loaded chats, messages and pictures on the phone so they show at once.",
+                         "notes": "Simpler main screen: your picture in the bottom bar opens Settings, Search and Saved Messages sit beside it, and the More menu is gone. Add contact is on the Contacts tab. Archived chats and Saved Messages have icons. Stories and today\u0027s birthdays show on top of the chat list when there are any. Fixed flags that showed as black flags in the emoji picker.",
                          "added": "2026-12-25"
                      }
                  ],

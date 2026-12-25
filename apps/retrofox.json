@@ -8,18 +8,18 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrofox.png",
   "releases": [
     {
-      "version": "0.3.16.2",
+      "version": "0.3.17.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "Retrofox.Browser",
       "product_id": "6F06E8EC-8324-431B-88EC-9542C6C8C48C",
       "publisher": "CN=Younes",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/Retrofox_0.3.16.2_ARM.appx",
-      "sha256": "76880af39ac21a74a33ac254e67fb55f8d79457c44eed59f25e0142486a2a209",
-      "size": 31148071,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/Retrofox_0.3.17.0_ARM.appx",
+      "sha256": "253e6168217179e3a9c95afc75239cba9488e54371cd2ae6cb7c74111c3d27e8",
+      "size": 31151518,
       "min_os": "8.10.0.0",
-      "notes": "Retrofox now runs on Windows 10 Mobile too (tested on a Lumia 950), alongside Windows Phone 8.1. Also fixes a start-up problem in the engine on ARM phones.",
-      "added": "2026-11-22"
+      "notes": "Lists and sideways strips inside pages now scroll with your finger, like the page itself. YouTube videos play instead of failing (they can look choppy). On phones with very large screens, fixes for a lost connection while scrolling and for taps that did nothing.",
+      "added": "2026-12-26"
     }
   ],
   "icon_sha256": "ddfdccbe71a44468709fc28fe8d41f32199e8654090fda3aea92117b5a1fe4a2",

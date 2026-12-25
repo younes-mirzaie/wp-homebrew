@@ -8,18 +8,18 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.23.0",
+                         "version": "0.9.24.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.23.0_ARM.appx",
-                         "sha256": "ed52ecd6c758c05fc0c738a99040a61d06432cdf231a8b810d2b675f8b093676",
-                         "size": 9805744,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.24.0_ARM.appx",
+                         "sha256": "215e82a9b13a56359a7a5c52067bdcd019bf2d30f3edeac07cf50a83ffcb9feb",
+                         "size": 9813341,
                          "min_os": "10.0.15063.0",
-                         "notes": "Profile page redone in Windows 10 style, with the chat\u0027s photos and videos below that keep loading as you scroll. Files, links and voice are one tap away.",
-                         "added": "2026-12-25"
+                         "notes": "Polish: long chat names trim neatly, muted chats show a gray unread count, larger chat bar icons, Ctrl+F searches the chat and Esc closes search or the reply, and on PCs you can type as soon as a chat opens.",
+                         "added": "2026-12-26"
                      }
                  ],
     "icon_sha256": "89509c98e04debf4df23aa7965c051dce2c5f4431e5fd2a49dd54b0ddbea3638",

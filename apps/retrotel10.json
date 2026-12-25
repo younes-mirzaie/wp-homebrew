@@ -8,17 +8,17 @@
     "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/retrotel.png",
     "releases": [
                      {
-                         "version": "0.9.22.0",
+                         "version": "0.9.23.0",
                          "kind": "appx",
                          "arch": "arm",
                          "package_name": "RetroTel10",
                          "product_id": "F8AAF068-B4B0-498B-BB38-77EF7913F802",
                          "publisher": "CN=RetroTel",
-                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.22.0_ARM.appx",
-                         "sha256": "e82ca06c45698ca36fd45ec6c6a0644a80fc3787793001b53fb2d29d2081048b",
-                         "size": 9793237,
+                         "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RetroTel10_0.9.23.0_ARM.appx",
+                         "sha256": "ed52ecd6c758c05fc0c738a99040a61d06432cdf231a8b810d2b675f8b093676",
+                         "size": 9805744,
                          "min_os": "10.0.15063.0",
-                         "notes": "Wide layout with chats on the left, bar on top on PCs, see-through list background, no title bar on PCs (small RetroTel caption instead). The chat list stays current and updates in place without flashing. Chats open at the newest message without jumping. Enter sends on a keyboard (Shift+Enter for a new line). Ctrl+V pastes pictures. Placeholder pictures and group sender names use the same colors as official Telegram apps. Pick your own accent color in Settings. Saved Messages show on the sent side; messages forwarded from others show on the left under their sender.",
+                         "notes": "Profile page redone in Windows 10 style, with the chat\u0027s photos and videos below that keep loading as you scroll. Files, links and voice are one tap away.",
                          "added": "2026-12-25"
                      }
                  ],

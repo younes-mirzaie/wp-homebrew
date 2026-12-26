@@ -8,17 +8,17 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
   "releases": [
     {
-      "version": "0.7.0.0",
+      "version": "0.8.0.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "RawPhotos",
       "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
       "publisher": "CN=RawPhotos",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.7.0.0_ARM.appx",
-      "sha256": "90296f7fe1e3276a0bddfe99be410145a57d4af3a33dc472a720c690aaf0f6bd",
-      "size": 1481270,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.8.0.0_ARM.appx",
+      "sha256": "81f48ad37ac0bff81eda4bee3ade6f045e45438c93568d8831d5c93dc0f4a65a",
+      "size": 1502596,
       "min_os": "10.0.15063.0",
-      "notes": "Syncing with your computer is encrypted. Needs Rawzy Companion 0.12 or later; link your computer again after updating.",
+      "notes": "No more downloads in a browser; use Rawzy Companion. Fixes for syncing, clearing and opening photos.",
       "added": "2026-12-26"
     }
   ],

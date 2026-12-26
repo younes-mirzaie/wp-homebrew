@@ -8,17 +8,17 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
   "releases": [
     {
-      "version": "0.6.3.0",
+      "version": "0.7.0.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "RawPhotos",
       "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
       "publisher": "CN=RawPhotos",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.6.3.0_ARM.appx",
-      "sha256": "d615abbeccde251704914c4b88b4b34ce23424fb3bde0178155c4b6bf3c455bf",
-      "size": 1468178,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.7.0.0_ARM.appx",
+      "sha256": "90296f7fe1e3276a0bddfe99be410145a57d4af3a33dc472a720c690aaf0f6bd",
+      "size": 1481270,
       "min_os": "10.0.15063.0",
-      "notes": "The link to the computer app sits next to linking, until a computer is linked.",
+      "notes": "Syncing with your computer is encrypted. Needs Rawzy Companion 0.12 or later; link your computer again after updating.",
       "added": "2026-12-26"
     }
   ],

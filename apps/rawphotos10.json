@@ -8,18 +8,18 @@
   "icon": "https://younes-mirzaie.github.io/wp-homebrew/icons/rawphotos.png",
   "releases": [
     {
-      "version": "0.8.1.0",
+      "version": "0.8.2.0",
       "kind": "appx",
       "arch": "arm",
       "package_name": "RawPhotos",
       "product_id": "3C5B7F0E-9A42-4D1B-8E67-52D0C1A4F9B8",
       "publisher": "CN=RawPhotos",
-      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.8.1.0_ARM.appx",
-      "sha256": "33b15aa08a6ae5a751d1ab6ea23632297e6485f9b4eed0c5d798bfaf48a9239d",
-      "size": 1506039,
+      "url": "https://younes-mirzaie.github.io/wp-homebrew/packages/RawPhotos_0.8.2.0_ARM.appx",
+      "sha256": "147e80f7d469c0967b5b959d635b0321b503349009de2b48bffd322b84594ae8",
+      "size": 1530753,
       "min_os": "10.0.15063.0",
-      "notes": "Linked computers find your phone again when its address changes.",
-      "added": "2026-12-26"
+      "notes": "Raw photos open faster.",
+      "added": "2026-12-27"
     }
   ],
   "icon_sha256": "2739591397190357696557100bf0b4e12bf12a47bb65d361bf1099f935195d90",
